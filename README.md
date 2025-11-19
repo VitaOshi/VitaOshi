@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm just a newcomer on GitHub. So actually I have nothing to show here :P
+
+### About the Avatar
+
+The avatar is cropped from an [artwork](https://www.bilibili.com/opus/1133212436582629397) illustrated by [清旿丛](https://space.bilibili.com/233995535).
+
 <!--
 **VitaOshi/VitaOshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
